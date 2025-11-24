@@ -200,8 +200,8 @@ export default function InventoryPage() {
                                             <div>
                                                 <p className="font-medium text-slate-900">{item.name}</p>
                                                 <div className="flex gap-2 mt-1">
-                                                    {item.fragile && <Badge variant="secondary" className="text-[10px] h-5 px-1.5 bg-yellow-100 text-yellow-700 hover:bg-yellow-100">Frágil</Badge>}
-                                                    {item.disassemble && <Badge variant="secondary" className="text-[10px] h-5 px-1.5 bg-blue-100 text-blue-700 hover:bg-blue-100">Desmontar</Badge>}
+                                                    {'fragile' in item && item.fragile && <Badge variant="secondary" className="text-[10px] h-5 px-1.5 bg-yellow-100 text-yellow-700 hover:bg-yellow-100">Frágil</Badge>}
+                                                    {'disassemble' in item && item.disassemble && <Badge variant="secondary" className="text-[10px] h-5 px-1.5 bg-blue-100 text-blue-700 hover:bg-blue-100">Desmontar</Badge>}
                                                 </div>
                                             </div>
 
